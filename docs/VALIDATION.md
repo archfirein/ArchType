@@ -26,3 +26,7 @@ Installer tests call installation code only in an isolated test directory. They 
 - Translations have not received independent native-speaker review.
 
 `verify.ps1` independently reads PE/CLR headers and compares the installer's embedded application with the portable application for all three targets. Build scripts do not change execution-policy settings, install keyboard packs, or launch the desktop app during verification.
+
+## Hosted CI
+
+The GitHub-hosted job builds all targets and performs PE/CLR and payload checks. It does not claim desktop execution coverage. The full suite includes large-window and 150% layout simulations, installed script fonts, native hidden windows, and Windows shortcut integration. A first hosted run hit the runner's maximum-window limit during a 150% layout case; that is recorded separately from the successful local x64/x86 execution results above. Run `build.ps1 -RunTests` on a Windows desktop with adequate display space and language fonts for the full suite.

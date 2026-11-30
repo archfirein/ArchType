@@ -83,6 +83,8 @@ If local PowerShell policy prevents executing a script file, run its contents di
 
 Outputs are written to `artifacts/x64`, `artifacts/x86`, and `artifacts/arm64`. Tests run only where the host supports that target. ARM64 builds on an x64 host are verified statically and require a Windows ARM64 machine for execution testing.
 
+The hosted GitHub workflow builds and statically verifies all targets. Full desktop tests are run separately on a suitable Windows desktop; hosted CI success is not a claim of ARM64 or physical IME execution coverage.
+
 ## Validation
 
 - **x64:** all 2,406 checks passed on the build machine.
