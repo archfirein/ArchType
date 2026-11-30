@@ -1,0 +1,8 @@
+.tools/
+artifacts/
+*.user
+*.suo
+*.tmp
+.vs/
+bin/
+obj/

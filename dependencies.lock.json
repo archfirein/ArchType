@@ -1,0 +1,23 @@
+[
+  {
+    "name": "compiler",
+    "package": "microsoft.net.compilers.toolset",
+    "version": "5.12.0",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.net.compilers.toolset/5.12.0/microsoft.net.compilers.toolset.5.12.0.nupkg",
+    "sha256": "1A498048DDC7BD5FDC2883E7C77F733A3727693E88518851CF8A8EF93CB5FA8D"
+  },
+  {
+    "name": "net48",
+    "package": "microsoft.netframework.referenceassemblies.net48",
+    "version": "1.0.3",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netframework.referenceassemblies.net48/1.0.3/microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg",
+    "sha256": "8A7E348538E7EB91351696911689F49E3D4F63F8BAB517432BBE159B8B1104A2"
+  },
+  {
+    "name": "net481",
+    "package": "microsoft.netframework.referenceassemblies.net481",
+    "version": "1.0.3",
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.netframework.referenceassemblies.net481/1.0.3/microsoft.netframework.referenceassemblies.net481.1.0.3.nupkg",
+    "sha256": "917848BB273021E5AD42D5CD38CF5E637C52D90760BA43D1B2192EBF7BD6CF44"
+  }
+]
